@@ -1,4 +1,4 @@
-# Xiekeyun
+# Xiekeyun (携客云)
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,101 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Xiekeyun is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/xiekeyun
+Xiekeyun (携客云), operated by Shenzhen Xieke Hulian Technology Co., Ltd. (深圳市携客互联科技有限公司), is a Chinese SaaS provider of AI-driven supplier relationship management (SRM) software for manufacturers. Its cloud platform covers supplier lifecycle management, RFQ, tendering and bidding, purchase order follow-up, forecast (FCST) planning collaboration, inbound material and barcode label printing, quality collaboration, reconciliation and invoicing, and supplier performance evaluation, with standard data integration interfaces to ERP, MES, WMS/APS and OA systems. Offered as SaaS or private deployment.
+
+**Areas:** Company · SRM · Supplier Management · Procurement · Supply Chain · Manufacturing · SaaS · China
+
+## Xiekeyun (携客云) on APIs.io
+
+Everything profiled for Xiekeyun (携客云) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xiekeyun/](https://apis.io/providers/xiekeyun/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xiekeyun (携客云) Domain Security](https://apis.io/security/xiekeyun/xiekeyun-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Xiekeyun (携客云) Plans Pricing](https://apis.io/plans/xiekeyun/xiekeyun-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Xiekeyun (携客云) Rate Limits](https://apis.io/rate-limits/xiekeyun/xiekeyun-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.xiekeyun.com/)
+- [Documentation](https://help.xiekeyun.com/)
+- [Support](https://www.xiekeyun.com/service/)
+- [Blog](https://www.xiekeyun.com/news/)
+
+## API Evangelist rating
+
+**Kin Score 6.3** — minimal · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 44.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 0.0 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xiekeyun/](https://apis.io/providers/xiekeyun/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xiekeyun (携客云): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xiekeyun/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
